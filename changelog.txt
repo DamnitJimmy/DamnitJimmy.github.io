@@ -1,6 +1,6 @@
 Current File version 0.6.3
 	Unedited "what/THI2/index.html"
-	Comment: Due to game series lore
+	Note: Due to game series lore
 
 File version 0.6.2
 	Edited "what/THI2/index.html"
