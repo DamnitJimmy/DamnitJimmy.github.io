@@ -1,4 +1,8 @@
-Current File version
+Current File version 0.6.1
+	Edited "FileOfOtherFiles.html"
+	Added The Hidden Idol Part Two
+
+File version 0.5.3
 	Edited "FunnyGuy.html"
 	Various Link Editing
 
